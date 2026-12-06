@@ -1,8 +1,8 @@
 # Bitcoin Closing Price on 7 December
 
-[![make.fun competition](https://make.fun/badge/competition/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)](https://make.fun/c/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
-[![make.fun rank](https://make.fun/badge/rank/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)](https://make.fun/c/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
-[![make.fun reward](https://make.fun/badge/reward/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)](https://make.fun/c/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+[![make.fun · u-shino-bitcoin-closing-price-on-7-december-ce99d0a2](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2?utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+[![rank](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/Dickynuroctavian/makefun-btc-price/rank.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+[![reward](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/Dickynuroctavian/makefun-btc-price/reward.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2?utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
 
 One exact Bitcoin price call and one sentence of reasoning per entry,
 compared by an AI judge on how exact the price is and how concrete the
